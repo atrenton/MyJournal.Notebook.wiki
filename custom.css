@@ -1,0 +1,29 @@
+/* REF: https://github.com/gollum/gollum/wiki/Custom-Styling-and-Views */
+
+/* remove border from footer */
+div#footer-content.Box {
+    border: none;
+}
+
+/* display all sidebar div and p child elements inline */
+div#sidebar-content > div, div#sidebar-content > p {
+    display: inline;
+}
+
+/* decrease hr margin in sidebar */
+div#sidebar-content > hr {
+    margin: 5px 0;
+}
+
+#footer-content {
+  width: 83%;
+}
+
+#sidebar-content {
+  width: 17%;
+}
+
+.octicon-three-bars {
+  position: relative;
+  left: 33px;
+}
