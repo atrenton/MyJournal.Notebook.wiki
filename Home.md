@@ -10,10 +10,10 @@ So, here is where you can find information on how to quickly get started with th
 
 What does the **MyJournal.Notebook** add-in for OneNote do? OneNote uses a hierarchical structure to organize its notebooks:
 
-:one: [Notebook](#notebook)  
-:two: [Section Group](#section-group)  
-:three: [Section](#section)  
-:four: [Page](#page)  
+:one: [Notebook](#one-notebook)  
+:two: [Section Group](#two-section-group)  
+:three: [Section](#three-section)  
+:four: [Page](#four-page)  
 
 The add-in automates the creation of this structure on local storage with one button click and does nothing more; leaving you to document your daily interactions, ideas and inspirations in OneNote.
 
