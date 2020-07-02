@@ -1,6 +1,4 @@
----
-title: Welcome to the MyJournal.Notebook Wiki
----
+# Welcome to the MyJournal.Notebook Wiki
 
 >["**Wiki**"](https://en.wikipedia.org/wiki/Wiki) is a Hawaiian word meaning "quick".
 
