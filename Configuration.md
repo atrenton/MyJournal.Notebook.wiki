@@ -1,20 +1,20 @@
 # MyJournal.Notebook Configuration
 
-## :movie_camera: Quick Start [Videos](videos/Videos.md)
+## :movie_camera: Quick Start [[Videos]]
 
-- [Select journal page template](videos/Videos.md#select-journal-page-template)
-- [Select journal paper size](videos/Videos.md#select-journal-paper-size)
-- [Create journal page](videos/Videos.md#create-journal-page)
-- [Select journal page color](videos/Videos.md#select-journal-page-color)
-- [Select journal page title date format](videos/Videos.md#select-journal-page-title-date-format)
-- [Select journal page rule lines format](videos/Videos.md#select-journal-page-rule-lines-format)
+- [Select journal page template](/atrenton/MyJournal.Notebook/wiki/Videos#select-journal-page-template)
+- [Select journal paper size](/atrenton/MyJournal.Notebook/wiki/Videos#select-journal-paper-size)
+- [Create journal page](/atrenton/MyJournal.Notebook/wiki/Videos#create-journal-page)
+- [Select journal page color](/atrenton/MyJournal.Notebook/wiki/Videos#select-journal-page-color)
+- [Select journal page title date format](/atrenton/MyJournal.Notebook/wiki/Videos#select-journal-page-title-date-format)
+- [Select journal page rule lines format](/atrenton/MyJournal.Notebook/wiki/Videos#select-journal-page-rule-lines-format)
 
 ## :bulb: Examples
 
 ### :small_blue_diamond: Business Use
 
-![Example Business Use](/images/Example-Business-Use.png)
+[[/images/Example-Business-Use.png|alt=Example Business Use]]
 
 ### :small_blue_diamond: Personal Use
 
-![Example Personal Use](/images/Example-Personal-Use.png)
+[[/images/Example-Personal-Use.png|alt=Example Personal Use]]
