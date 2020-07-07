@@ -27,3 +27,8 @@ div#sidebar-content > hr {
   position: relative;
   left: 33px;
 }
+
+video {
+  width: 100%;
+  height: 100%;
+}

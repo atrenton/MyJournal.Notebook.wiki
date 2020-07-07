@@ -28,6 +28,7 @@ wiki_options = {
   :display_metadata => false,
   :emoji => true,
   :h1_title => true,
+  :js => true,
   :version => true
 }
 Precious::App.set(:wiki_options, wiki_options)
