@@ -4,7 +4,7 @@
 
 ### Select journal page template
 
-<video src="/videos/select-page-template.mp4">
+<video src="https://raw.githubusercontent.com/wiki/atrenton/MyJournal.Notebook/videos/select-page-template.mp4">
   HTML5 video is not supported on this Browser.
 </video>
 
@@ -12,7 +12,7 @@
 
 ### Select journal paper size
 
-<video src="/videos/select-paper-size.mp4">
+<video src="https://raw.githubusercontent.com/wiki/atrenton/MyJournal.Notebook/videos/select-paper-size.mp4">
   HTML5 video is not supported on this Browser.
 </video>
 
@@ -22,7 +22,7 @@
 
 ### Create journal page
 
-<video src="/videos/create-journal-page.mp4">
+<video src="https://raw.githubusercontent.com/wiki/atrenton/MyJournal.Notebook/videos/create-journal-page.mp4">
   HTML5 video is not supported on this Browser.
 </video>
 
@@ -30,7 +30,7 @@
 
 ### Select journal page color
 
-<video src="/videos/select-page-color.mp4">
+<video src="https://raw.githubusercontent.com/wiki/atrenton/MyJournal.Notebook/videos/select-page-color.mp4">
   HTML5 video is not supported on this Browser.
 </video>
 
@@ -38,7 +38,7 @@
 
 ### Select journal page title date format
 
-<video src="/videos/select-page-title-date-format.mp4">
+<video src="https://raw.githubusercontent.com/wiki/atrenton/MyJournal.Notebook/videos/select-page-title-date-format.mp4">
   HTML5 video is not supported on this Browser.
 </video>
 
@@ -46,7 +46,7 @@
 
 ### Select journal page rule lines format
 
-<video src="/videos/select-page-rule-lines-format.mp4">
+<video src="https://raw.githubusercontent.com/wiki/atrenton/MyJournal.Notebook/videos/select-page-rule-lines-format.mp4">
   HTML5 video is not supported on this Browser.
 </video>
 
