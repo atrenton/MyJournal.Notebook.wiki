@@ -1,6 +1,4 @@
----
-title: MyJournal.Notebook Installation
----
+# MyJournal.Notebook Installation
 
 ## :computer: Prerequisites
 
