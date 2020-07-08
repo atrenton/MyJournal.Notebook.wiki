@@ -1,13 +1,13 @@
 # MyJournal.Notebook Configuration
 
-## :movie_camera: Quick Start [[Videos]]
+## :movie_camera: Quick Start Videos
 
-- [Select journal page template](/atrenton/MyJournal.Notebook/wiki/Videos#select-journal-page-template)
-- [Select journal paper size](/atrenton/MyJournal.Notebook/wiki/Videos#select-journal-paper-size)
-- [Create journal page](/atrenton/MyJournal.Notebook/wiki/Videos#create-journal-page)
-- [Select journal page color](/atrenton/MyJournal.Notebook/wiki/Videos#select-journal-page-color)
-- [Select journal page title date format](/atrenton/MyJournal.Notebook/wiki/Videos#select-journal-page-title-date-format)
-- [Select journal page rule lines format](/atrenton/MyJournal.Notebook/wiki/Videos#select-journal-page-rule-lines-format)
+- [Select journal page template](/atrenton/MyJournal.Notebook/blob/master/docs/HowTo-Select-Journal-Page-Template.md)
+- [Select journal paper size](/atrenton/MyJournal.Notebook/blob/master/docs/HowTo-Select-Journal-Paper-Size.md)
+- [Create journal page](/atrenton/MyJournal.Notebook/blob/master/docs/HowTo-Create-Journal-Page.md)
+- [Select journal page color](/atrenton/MyJournal.Notebook/blob/master/docs/HowTo-Select-Page-Color.md)
+- [Select journal page title date format](/atrenton/MyJournal.Notebook/blob/master/docs/HowTo-Select-Page-Title.md)
+- [Select journal page rule lines format](/atrenton/MyJournal.Notebook/blob/master/docs/HowTo-Select-Rule-Lines.md)
 
 ## :bulb: Examples
 
