@@ -8,13 +8,21 @@ Here, you will find social media badges you can click on to chat with other user
 
 ---
 
-### :white_small_square: Chat &mdash; on gitter
+### :white_small_square: GitHub Discussions
 
-To chat with other users of the **MyJournal.Notebook** add-in, a [Gitter](https://gitter.im/) community has been created.
+To chat with other users of the **MyJournal.Notebook** add-in, a [GitHub Discussions](https://github.com/atrenton/MyJournal.Notebook/discussions) community has been created.
 
-To join, click the badge below.
+For questions about the add-in or to discuss new ideas and feature requests, click on the GitHub Discussions badge.
 
-[![Gitter chat](https://img.shields.io/gitter/room/atrenton/MyJournalNotebook?logo=gitter)](https://gitter.im/MyJournal-Notebook/community)
+[![GitHub Discussions](https://img.shields.io/badge/GitHub-Discussions-green?logo=github)](https://github.com/atrenton/MyJournal.Notebook/discussions)
+
+---
+
+### :white_small_square: GitHub Issues
+
+For enhancement requests or to report other issues with the **MyJournal.Notebook** add-in, click on the issues badge.
+
+[![GitHub Issues](https://img.shields.io/github/issues/atrenton/MyJournal.Notebook?logo=github)](https://github.com/atrenton/MyJournal.Notebook/issues)
 
 ---
 
@@ -28,17 +36,9 @@ Click the badge below for an encrypted chat.
 
 ---
 
-### :white_small_square: GitHub
-
-For enhancement requests or to report other issues with the **MyJournal.Notebook** add-in, click on the GitHub issues badge.
-
-[![GitHub issues](https://img.shields.io/github/issues/atrenton/MyJournal.Notebook?logo=github)](https://github.com/atrenton/MyJournal.Notebook/issues)
-
----
-
 ### :white_small_square: Twitter
 
-Follow me on Twitter for updates on the **MyJournal.Notebook** add-in. Use the [\#MyJournalNotebook](https://twitter.com/hashtag/MyJournalNotebook) hashtag when posting your feedback.
+Follow me on Twitter for updates on the **MyJournal.Notebook** add-in. Use the [\#MyJournalNotebook](https://twitter.com/hashtag/MyJournalNotebook?src=hashtag_click) hashtag when posting your feedback.
 
 [![Tweets](https://img.shields.io/twitter/url?label=tweets&logo=twitter&style=plastic&url=https%3A%2F%2Ftwitter.com%2FArtTrenton)](https://twitter.com/ArtTrenton)
 

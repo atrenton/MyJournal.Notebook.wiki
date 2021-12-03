@@ -8,6 +8,7 @@
 - [Select journal page color](/atrenton/MyJournal.Notebook/blob/master/docs/HowTo-Select-Page-Color.md)
 - [Select journal page title date format](/atrenton/MyJournal.Notebook/blob/master/docs/HowTo-Select-Page-Title.md)
 - [Select journal page rule lines format](/atrenton/MyJournal.Notebook/blob/master/docs/HowTo-Select-Rule-Lines.md)
+- [Select OneDrive storage account](/atrenton/MyJournal.Notebook/blob/master/docs/HowTo-Select-OneDrive-Storage-Account.md) (NEW)
 
 ## :bulb: Examples
 

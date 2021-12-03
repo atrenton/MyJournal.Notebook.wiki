@@ -2,7 +2,7 @@
 
 >["**Wiki**"](https://en.wikipedia.org/wiki/Wiki) is a Hawaiian word meaning "quick".
 
-So, here is where you can find information on how to quickly get started with the free [**MyJournal.Notebook**](https://github.com/atrenton/MyJournal.Notebook) open source add-in for Microsoft® OneNote® 2010 / 2013 / 2016 Windows desktop versions.
+So, here is where you can find information on how to quickly get started with the free [**MyJournal.Notebook**](https://github.com/atrenton/MyJournal.Notebook) open source add-in for Microsoft [OneNote for Windows](https://support.microsoft.com/en-us/office/what-s-the-difference-between-the-onenote-versions-a624e692-b78b-4c09-b07f-46181958118f#windows "What's the difference between the OneNote versions?") desktop application software. The **OneNote for Windows 10** app does not support add-ins.
 
 ## :book: Overview
 
@@ -13,7 +13,7 @@ What does the **MyJournal.Notebook** add-in for OneNote do? OneNote uses a hiera
 :three: [Section](#three-section)  
 :four: [Page](#four-page)  
 
-The add-in automates the creation of this structure on local storage with one button click and does nothing more; leaving you to document your daily interactions, ideas and inspirations in OneNote.
+With one button click, the add-in automates the creation of this structure on your `local` or `OneDrive - Personal` storage and does nothing more; leaving you to document your daily interactions, ideas and inspirations in OneNote.
 
 ---
 ### :one: **Notebook**

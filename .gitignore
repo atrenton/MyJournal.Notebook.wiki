@@ -1,2 +1,6 @@
+# Ignore docker container files
+config.rb
+Docker-Run.ps1
+
 # Ignore Markdownlint style file
 markdown-style.rb

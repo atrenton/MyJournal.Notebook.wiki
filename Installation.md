@@ -4,17 +4,20 @@
 
 - Microsoft Windows 7 OS or later  
 - Microsoft .NET Framework 4.6.2 or later  
-- Microsoft OneNote 2010 / 2013 / 2016 Windows desktop software (32-bit or 64-bit)  
+- Microsoft [OneNote for Windows] desktop application software (32-bit or 64-bit)  
 
 ## :wrench: Setup
 
-- To use this add-in, you must have a full Windows desktop version of OneNote 2010 / 2013 / 2016 that supports the creation of a notebook on local storage. Both 32- and 64-bit versions of OneNote are supported as of [release 16.2.0].  
-
-    - Unsupported versions of OneNote:
-        - OneNote for Windows 10
-        - OneNote 2016 installed from [here](https://www.onenote.com/download "https://www.onenote.com/download"), unless its combined with a paid MS Office product to unlock local notebook support. See [what additional benefits do I get if I use OneNote with an Microsoft 365 subscription or as part of Office 2019](https://support.office.com/en-us/article/frequently-asked-questions-about-onenote-6582c7ae-2ec6-408d-8b7a-3ed71a3c2103?ui=en-US&rs=en-US&ad=US#gen20) for more information.  
-
+- To use this add-in, you must have a Windows desktop version of OneNote installed as part of Office or [Microsoft 365](https://www.microsoft.com/en-us/microsoft-365). You can also download OneNote as a free standalone Windows desktop app with limited features (OneDrive notebook storage only). See the **Where to get it** section of the following document:
+    - [What's the difference between the OneNote versions?](https://support.microsoft.com/en-us/office/what-s-the-difference-between-the-onenote-versions-a624e692-b78b-4c09-b07f-46181958118f)  
+ 
+- Unsupported versions of OneNote:
+    - [OneNote for Windows 10]
+    - [OneNote 2010](https://docs.microsoft.com/en-us/lifecycle/products/microsoft-onenote-2010 "Microsoft Lifecycle Extended End Date: 10/13/2020") &mdash; if you are still using it, install [release 16.2.0].  
+ 
 - Download and install the [latest release] of the **MyJournal.Notebook.Setup** program.
 
-[latest release]:https://github.com/atrenton/MyJournal.Notebook/releases/latest
+[latest release]:https://github.com/atrenton/MyJournal.Notebook/releases "latest by date including pre-releases"
 [release 16.2.0]:https://github.com/atrenton/MyJournal.Notebook/releases/tag/v16.2.0
+[OneNote for Windows]:https://support.microsoft.com/en-us/office/what-s-the-difference-between-the-onenote-versions-a624e692-b78b-4c09-b07f-46181958118f#windows "What's the difference between the OneNote versions?"
+[OneNote for Windows 10]:https://support.microsoft.com/en-us/office/what-s-the-difference-between-the-onenote-versions-a624e692-b78b-4c09-b07f-46181958118f#windows "What's the difference between the OneNote versions?"
