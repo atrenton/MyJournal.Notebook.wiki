@@ -26,20 +26,10 @@ For enhancement requests or to report other issues with the **MyJournal.Notebook
 
 ---
 
-### :white_small_square: Chat &mdash; on keybase
-
-If you wish to privately communicate with the developer of the **MyJournal.Notebook** add-in, you can use [Keybase](https://keybase.io/).
-
-Click the badge below for an encrypted chat.
-
-[![Keybase chat](https://img.shields.io/static/v1.svg?label=chat&message=on%20keybase&logo=keybase)](https://keybase.io/atrenton/chat)
-
----
-
 ### :white_small_square: Twitter
 
 Follow me on Twitter for updates on the **MyJournal.Notebook** add-in. Use the [\#MyJournalNotebook](https://twitter.com/hashtag/MyJournalNotebook?src=hashtag_click) hashtag when posting your feedback.
 
-[![Tweets](https://img.shields.io/twitter/url?label=tweets&logo=twitter&style=plastic&url=https%3A%2F%2Ftwitter.com%2FArtTrenton)](https://twitter.com/ArtTrenton)
+[![tweets](https://img.shields.io/badge/twitter-545454.svg?logo=twitter)](https://twitter.com/ArtTrenton)
 
 ---

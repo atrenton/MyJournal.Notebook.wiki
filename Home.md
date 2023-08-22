@@ -56,4 +56,3 @@ With one button click, the add-in automates the creation of this structure on yo
         - HappyDay (personal)
 
 [[/images/4_Page.png|align=center,frame,alt=Fig. 4 &ndash; My Journal Notebook Page example]]
-
